@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact — OCAI Architects</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode:"class",
+    theme:{extend:{
+      colors:{
+        "primary":"#b0252a","primary-container":"#d23e3f","on-primary":"#ffffff",
+        "surface":"#fbf9f8","surface-container-low":"#f5f3f2","surface-container":"#f0eded",
+        "surface-container-high":"#eae8e7","surface-container-highest":"#e4e2e1","surface-container-lowest":"#ffffff",
+        "on-surface":"#1b1c1c","on-surface-variant":"#5a413f","outline-variant":"#e2bebc",
+        "secondary":"#5f5e5e","tertiary":"#605b56"
+      },
+      borderRadius:{"DEFAULT":"0px","lg":"0px","xl":"0px","full":"0px"},
+      fontFamily:{"headline":["Noto Serif","serif"],"body":["Manrope","sans-serif"],"label":["Inter","sans-serif"]}
+    }}
+  }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .input-line{border:none;border-bottom:1px solid #e2bebc;background:transparent;border-radius:0;padding:.6rem 0;width:100%;outline:none;font-family:'Manrope',sans-serif;font-size:1rem;color:#1b1c1c;transition:border-color .2s}
+  .input-line:focus{border-bottom-color:#b0252a}
+  .input-line::placeholder{color:#9a8280;font-size:.9rem}
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.visible{opacity:1;transform:none}
+  .reveal-left{opacity:0;transform:translateX(-20px);transition:opacity .6s ease,transform .6s ease}
+  .reveal-left.visible{opacity:1;transform:none}
+  #mobile-menu{display:none}
+  #mobile-menu.open{display:block}
+</style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col font-body">
+
+<nav class="fixed top-0 w-full z-50 bg-surface/95 backdrop-blur-md shadow-sm">
+  <div class="flex justify-between items-center w-full px-8 md:px-12 py-6 max-w-[1920px] mx-auto">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="images/logo.jpg" alt="OCAI" class="h-8 w-auto object-contain"/>
+      <span class="font-headline text-lg font-bold tracking-tight text-on-surface hidden sm:block">OCAI Architects</span>
+    </a>
+    <div class="hidden md:flex items-center gap-10">
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">Home</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="about.html">About</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="projects.html">Projects</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="services.html">Services</a>
+      <a class="font-label text-xs uppercase tracking-widest text-primary border-b border-primary pb-0.5" href="contact.html">Contact</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="contact.html" class="hidden md:inline-block bg-primary hover:bg-primary-container text-on-primary font-label text-xs uppercase tracking-widest px-6 py-3 transition-colors duration-300">Enquire</a>
+      <button id="menu-btn" class="md:hidden p-2 text-on-surface"><span class="material-symbols-outlined">menu</span></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-surface border-t border-outline-variant/20">
+    <div class="px-8 py-6 flex flex-col gap-5">
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="index.html">Home</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="about.html">About</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="projects.html">Projects</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="services.html">Services</a>
+      <a class="font-label text-xs uppercase tracking-widest text-primary" href="contact.html">Contact</a>
+      <a href="contact.html" class="bg-primary text-on-primary font-label text-xs uppercase tracking-widest px-6 py-3 text-center mt-2">Enquire</a>
+    </div>
+  </div>
+</nav>
+
+<main class="flex-grow pt-28 pb-24 px-8 md:px-12 lg:px-20">
+
+  <!-- Hero text -->
+  <section class="max-w-7xl mx-auto mb-20 reveal">
+    <p class="font-label text-[10px] uppercase tracking-[0.25em] text-primary mb-5">Get in Touch</p>
+    <h1 class="font-headline text-5xl md:text-7xl font-medium tracking-tight mb-6 leading-tight">Let's discuss<br/>your next project.</h1>
+    <p class="font-body text-xl text-on-surface-variant max-w-2xl leading-relaxed">We approach every commission with a commitment to enduring quality and architectural integrity. Reach out to begin the conversation.</p>
+  </section>
+
+  <!-- Grid -->
+  <section class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+
+    <!-- Form -->
+    <div class="lg:col-span-7 bg-surface-container-highest p-8 md:p-12 reveal">
+      <h2 class="font-headline text-3xl mb-2">Inquiries</h2>
+      <div class="w-16 h-0.5 bg-primary mb-8"></div>
+      <form class="space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant block mb-3">Full Name</label>
+            <input class="input-line" type="text" placeholder="Your full name" required/>
+          </div>
+          <div>
+            <label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant block mb-3">Email Address</label>
+            <input class="input-line" type="email" placeholder="your@email.com" required/>
+          </div>
+        </div>
+        <div>
+          <label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant block mb-3">Project Type</label>
+          <select class="input-line cursor-pointer appearance-none bg-transparent">
+            <option value="">Select project type…</option>
+            <option>Residential Architecture</option>
+            <option>Condominium / Multi-Family</option>
+            <option>Hotel / Hospitality</option>
+            <option>Commercial / Retail</option>
+            <option>Urban Planning</option>
+            <option>Interior Design</option>
+            <option>General Consultation</option>
+          </select>
+        </div>
+        <div>
+          <label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant block mb-3">Project Details</label>
+          <textarea class="input-line resize-none" rows="5" placeholder="Describe your project, location, timeline, and any relevant details…" required></textarea>
+        </div>
+        <div class="pt-2">
+          <button type="submit" class="bg-primary hover:bg-primary-container text-on-primary font-label text-xs uppercase tracking-widest px-8 py-4 transition-colors duration-300 inline-flex items-center gap-2">
+            Submit Inquiry
+            <span class="material-symbols-outlined" style="font-size:16px">arrow_forward</span>
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Info -->
+    <div class="lg:col-span-5 flex flex-col gap-10 reveal">
+      <div class="bg-surface-container-lowest p-8 border border-outline-variant/15">
+        <h3 class="font-headline text-2xl mb-1">Studio</h3>
+        <div class="w-8 h-0.5 bg-primary mb-6"></div>
+        <div class="space-y-6 text-sm">
+          <div>
+            <p class="font-label text-[10px] uppercase tracking-widest text-secondary mb-2">Address</p>
+            <p class="font-body text-on-surface leading-relaxed">Unit B — 1214 Chevrier Blvd<br/>Winnipeg, Manitoba R3T 1Y3<br/>Canada</p>
+          </div>
+          <div>
+            <p class="font-label text-[10px] uppercase tracking-widest text-secondary mb-2">Phone</p>
+            <a href="tel:+12044538898" class="font-body text-on-surface hover:text-primary transition-colors">204-453-8898</a>
+          </div>
+          <div>
+            <p class="font-label text-[10px] uppercase tracking-widest text-secondary mb-2">Email</p>
+            <a href="mailto:studio@ocai-architects.com" class="font-body text-on-surface hover:text-primary transition-colors break-all">studio@ocai-architects.com</a>
+          </div>
+          <div>
+            <p class="font-label text-[10px] uppercase tracking-widest text-secondary mb-2">Office Hours</p>
+            <p class="font-body text-on-surface">Monday — Friday<br/>8:30 AM — 5:00 PM CST</p>
+            <p class="font-body text-sm text-tertiary mt-2 italic">Consultations by appointment.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project image teaser -->
+      <div class="relative overflow-hidden group">
+        <img src="images/hyatt_house_2.jpg" alt="OCAI Project" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-on-surface/20 group-hover:bg-on-surface/10 transition-colors duration-300"></div>
+        <div class="absolute bottom-4 left-4">
+          <p class="font-label text-[10px] uppercase tracking-widest text-white/80">Recent Work</p>
+          <p class="font-headline text-white font-medium">Hyatt House Southwest Winnipeg</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<footer class="py-20 px-8 md:px-12 bg-surface-container-low border-t border-outline-variant/15 mt-auto">
+  <div class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 items-start">
+    <div class="md:col-span-2">
+      <img src="images/logo.jpg" alt="OCAI" class="h-10 w-auto object-contain mb-4"/>
+      <p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Unit B — 1214 Chevrier Blvd</p>
+      <p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Winnipeg, Manitoba R3T 1Y3</p>
+      <p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mt-4">© 2026 Otto Cheng Architect Inc.</p>
+    </div>
+    <div class="flex flex-col gap-4">
+      <a href="index.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Home</a>
+      <a href="about.html" class="font-label text-[10px] uppercase tracking-widests text-on-surface-variant hover:text-primary transition-colors">About</a>
+      <a href="projects.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Projects</a>
+      <a href="services.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Services</a>
+      <a href="contact.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Contact</a>
+    </div>
+    <div class="flex flex-col gap-4">
+      <a href="tel:+12044538898" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">204-453-8898</a>
+      <a href="mailto:studio@ocai-architects.com" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">studio@ocai-architects.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('menu-btn').addEventListener('click',()=>{document.getElementById('mobile-menu').classList.toggle('open');});
+  const observer=new IntersectionObserver((e)=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');}),{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal,.reveal-left').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>

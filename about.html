@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About — OCAI Architects</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode:"class",
+    theme:{extend:{
+      colors:{
+        "primary":"#b0252a","primary-container":"#d23e3f","on-primary":"#ffffff",
+        "surface":"#fbf9f8","surface-container-low":"#f5f3f2","surface-container":"#f0eded",
+        "surface-container-high":"#eae8e7","surface-container-highest":"#e4e2e1","surface-container-lowest":"#ffffff",
+        "on-surface":"#1b1c1c","on-surface-variant":"#5a413f","outline-variant":"#e2bebc",
+        "secondary":"#5f5e5e","tertiary-container":"#79746e","on-tertiary-container":"#fffbff"
+      },
+      borderRadius:{"DEFAULT":"0px","lg":"0px","xl":"0px","full":"0px"},
+      fontFamily:{"headline":["Noto Serif","serif"],"body":["Manrope","sans-serif"],"label":["Inter","sans-serif"]}
+    }}
+  }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.visible{opacity:1;transform:none}
+  .reveal-left{opacity:0;transform:translateX(-24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal-left.visible{opacity:1;transform:none}
+  .nav-scrolled{background:rgba(251,249,248,0.95)!important;backdrop-filter:blur(20px)!important;box-shadow:0 1px 0 rgba(27,28,28,0.08)}
+  #mobile-menu{display:none}
+  #mobile-menu.open{display:block}
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+<nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-500 bg-surface/95 backdrop-blur-md shadow-sm">
+  <div class="flex justify-between items-center w-full px-8 md:px-12 py-6 max-w-[1920px] mx-auto">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="images/logo.jpg" alt="OCAI" class="h-8 w-auto object-contain"/>
+      <span class="font-headline text-lg font-bold tracking-tight text-on-surface hidden sm:block">OCAI Architects</span>
+    </a>
+    <div class="hidden md:flex items-center gap-10">
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">Home</a>
+      <a class="font-label text-xs uppercase tracking-widest text-primary border-b border-primary pb-0.5" href="about.html">About</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="projects.html">Projects</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="services.html">Services</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="contact.html">Contact</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="contact.html" class="hidden md:inline-block bg-primary hover:bg-primary-container text-on-primary font-label text-xs uppercase tracking-widest px-6 py-3 transition-colors duration-300">Enquire</a>
+      <button id="menu-btn" class="md:hidden p-2 text-on-surface"><span class="material-symbols-outlined">menu</span></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-surface border-t border-outline-variant/20">
+    <div class="px-8 py-6 flex flex-col gap-5">
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="index.html">Home</a>
+      <a class="font-label text-xs uppercase tracking-widest text-primary" href="about.html">About</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="projects.html">Projects</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="services.html">Services</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="contact.html">Contact</a>
+      <a href="contact.html" class="bg-primary text-on-primary font-label text-xs uppercase tracking-widest px-6 py-3 text-center mt-2">Enquire</a>
+    </div>
+  </div>
+</nav>
+
+<main class="pt-24">
+  <!-- Hero -->
+  <section class="min-h-[80vh] flex flex-col justify-center px-8 md:px-12 py-20 bg-surface max-w-screen-2xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5 reveal-left">
+        <p class="font-label text-[10px] uppercase tracking-[0.25em] text-primary mb-5">About OCAI</p>
+        <h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-on-surface mb-8">
+          Built for<br/>Permanence.
+        </h1>
+        <p class="font-body text-lg text-on-surface-variant leading-relaxed mb-8">
+          Otto Cheng Architect Incorporated (OCAI) is an established architectural, interior design and urban planning firm dedicated to the uncompromising fundamentals of architecture and practice.
+        </p>
+        <p class="font-body text-base text-on-surface-variant leading-relaxed">
+          A small-sized firm with vast experience across a wide range of building types — with fresh ideas that meet programmatic requirements and critical deadlines within tight budget constraints.
+        </p>
+      </div>
+      <div class="lg:col-span-7 relative h-[500px] lg:h-[750px] reveal">
+        <img src="images/hyatt_house_1.jpg" alt="Hyatt House Southwest Winnipeg" class="w-full h-full object-cover shadow-[0_24px_80px_rgba(27,28,28,0.12)]"/>
+        <div class="absolute bottom-0 right-0 bg-surface/90 backdrop-blur-xl p-6 max-w-sm hidden md:block">
+          <p class="font-label text-[10px] uppercase tracking-widest text-primary mb-2">Featured Project</p>
+          <p class="font-body text-sm text-on-surface-variant leading-relaxed">Hyatt House Southwest Winnipeg — a landmark hospitality project combining structural precision with warm guest-focused design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="py-32 px-8 md:px-12 bg-surface-container-low">
+    <div class="max-w-screen-2xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+        <div class="lg:col-span-4 reveal-left">
+          <h2 class="font-headline text-3xl md:text-4xl font-bold tracking-tight text-on-surface lg:sticky lg:top-32">Our Philosophy</h2>
+        </div>
+        <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="bg-surface-container-lowest p-8 border-t-2 border-primary hover:bg-surface-container-highest transition-colors duration-500 group reveal">
+            <span class="material-symbols-outlined text-4xl text-primary mb-5 block font-light">architecture</span>
+            <h3 class="font-headline text-xl font-bold mb-3 text-on-surface group-hover:text-primary transition-colors">Client-Centred Design</h3>
+            <p class="font-body text-on-surface-variant leading-relaxed text-sm">We believe our clients' visions and expectations are the provenance of our design inspiration. Every project begins with deep listening.</p>
+          </div>
+          <div class="bg-surface-container-lowest p-8 border-t-2 border-primary hover:bg-surface-container-highest transition-colors duration-500 group reveal">
+            <span class="material-symbols-outlined text-4xl text-primary mb-5 block font-light">eco</span>
+            <h3 class="font-headline text-xl font-bold mb-3 text-on-surface group-hover:text-primary transition-colors">Sustainable Practice</h3>
+            <p class="font-body text-on-surface-variant leading-relaxed text-sm">Responsible, sustainable, and economically viable projects that fulfill client expectations and end-user needs for generations.</p>
+          </div>
+          <div class="bg-surface-container-lowest p-8 border-t-2 border-primary hover:bg-surface-container-highest transition-colors duration-500 group reveal">
+            <span class="material-symbols-outlined text-4xl text-primary mb-5 block font-light">straighten</span>
+            <h3 class="font-headline text-xl font-bold mb-3 text-on-surface group-hover:text-primary transition-colors">Attention to Detail</h3>
+            <p class="font-body text-on-surface-variant leading-relaxed text-sm">Persistent focus on detail guides every decision — from initial spatial massing through final construction documentation.</p>
+          </div>
+          <div class="bg-surface-container-lowest p-8 border-t-2 border-primary hover:bg-surface-container-highest transition-colors duration-500 group reveal">
+            <span class="material-symbols-outlined text-4xl text-primary mb-5 block font-light">hub</span>
+            <h3 class="font-headline text-xl font-bold mb-3 text-on-surface group-hover:text-primary transition-colors">Integrated Services</h3>
+            <p class="font-body text-on-surface-variant leading-relaxed text-sm">Architecture, interior design, urban planning and building code analysis — all under one roof for seamless, efficient delivery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reach -->
+  <section class="py-32 px-8 md:px-12 bg-surface">
+    <div class="max-w-screen-2xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+        <div class="reveal-left">
+          <p class="font-label text-[10px] uppercase tracking-[0.25em] text-primary mb-5">Global Reach</p>
+          <h2 class="font-headline text-4xl font-bold tracking-tight text-on-surface mb-8">Local expertise.<br/>International scale.</h2>
+          <p class="font-body text-on-surface-variant leading-relaxed mb-6">
+            Though based in Winnipeg, Manitoba, OCAI has completed projects across Canada — Vancouver, Calgary, Winnipeg — and internationally in Singapore and Shanghai.
+          </p>
+          <p class="font-body text-on-surface-variant leading-relaxed">
+            Our integrated approach allows a small team to deliver the rigour of a large firm, maintaining personal relationships with every client while meeting international standards of design and construction.
+          </p>
+        </div>
+        <div class="grid grid-cols-2 gap-4 reveal">
+          <div class="aspect-square overflow-hidden">
+            <img src="images/crocus_gardens.jpg" alt="Crocus Gardens" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"/>
+          </div>
+          <div class="aspect-square overflow-hidden mt-8">
+            <img src="images/murano.jpg" alt="Murano Gardens" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"/>
+          </div>
+          <div class="aspect-square overflow-hidden">
+            <img src="images/bunns_creek.jpg" alt="Bunns Creek" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"/>
+          </div>
+          <div class="aspect-square overflow-hidden mt-8">
+            <img src="images/l_house_1.jpg" alt="L House Competition" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Affiliations -->
+  <section class="py-20 px-8 md:px-12 bg-surface-container-low">
+    <div class="max-w-screen-2xl mx-auto reveal">
+      <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-12">Affiliations</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="p-8 bg-surface-container-lowest border border-outline-variant/15 flex items-center justify-center grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300">
+          <span class="font-headline font-bold text-2xl text-on-surface">MAA</span>
+        </div>
+        <div class="p-8 bg-surface-container-lowest border border-outline-variant/15 flex items-center justify-center grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300">
+          <span class="font-headline font-bold text-2xl text-on-surface">AIBC</span>
+        </div>
+        <div class="p-8 bg-surface-container-lowest border border-outline-variant/15 flex items-center justify-center grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 text-center">
+          <span class="font-headline font-bold text-xl text-on-surface">LEED<br/>Certified</span>
+        </div>
+        <div class="p-8 bg-surface-container-lowest border border-outline-variant/15 flex items-center justify-center grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 text-center">
+          <span class="font-headline font-bold text-xl text-on-surface">AAA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="py-20 px-8 md:px-12 bg-surface-container-low border-t border-outline-variant/15">
+  <div class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 items-start">
+    <div class="md:col-span-2">
+      <img src="images/logo.jpg" alt="OCAI" class="h-10 w-auto object-contain mb-4"/>
+      <p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Unit B — 1214 Chevrier Blvd</p>
+      <p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Winnipeg, Manitoba R3T 1Y3</p>
+      <p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mt-4">© 2026 Otto Cheng Architect Inc.</p>
+    </div>
+    <div class="flex flex-col gap-4">
+      <a href="index.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Home</a>
+      <a href="about.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">About</a>
+      <a href="projects.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Projects</a>
+      <a href="services.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Services</a>
+      <a href="contact.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Contact</a>
+    </div>
+    <div class="flex flex-col gap-4">
+      <a href="tel:+12044538898" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">204-453-8898</a>
+      <a href="mailto:studio@ocai-architects.com" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">studio@ocai-architects.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('menu-btn').addEventListener('click',()=>{document.getElementById('mobile-menu').classList.toggle('open');});
+  const observer=new IntersectionObserver((e)=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');}),{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal,.reveal-left').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>

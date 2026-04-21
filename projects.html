@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects — OCAI Architects</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode:"class",
+    theme:{extend:{
+      colors:{
+        "primary":"#b0252a","primary-container":"#d23e3f","on-primary":"#ffffff",
+        "surface":"#fbf9f8","surface-container-low":"#f5f3f2","surface-container":"#f0eded",
+        "surface-container-high":"#eae8e7","surface-container-highest":"#e4e2e1","surface-container-lowest":"#ffffff",
+        "on-surface":"#1b1c1c","on-surface-variant":"#5a413f","outline-variant":"#e2bebc",
+        "secondary":"#5f5e5e","secondary-container":"#e4e2e1"
+      },
+      borderRadius:{"DEFAULT":"0px","lg":"0px","xl":"0px","full":"0px"},
+      fontFamily:{"headline":["Noto Serif","serif"],"body":["Manrope","sans-serif"],"label":["Inter","sans-serif"]}
+    }}
+  }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .gallery-item img{transition:transform .7s ease}
+  .gallery-item:hover img{transform:scale(1.04)}
+  .gallery-overlay{opacity:0;transition:opacity .4s ease}
+  .gallery-item:hover .gallery-overlay{opacity:1}
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.visible{opacity:1;transform:none}
+  #mobile-menu{display:none}
+  #mobile-menu.open{display:block}
+  .filter-btn.active{background-color:#b0252a;color:#fff}
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+<nav class="fixed top-0 w-full z-50 bg-surface/95 backdrop-blur-md shadow-sm">
+  <div class="flex justify-between items-center w-full px-8 md:px-12 py-6 max-w-[1920px] mx-auto">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="images/logo.jpg" alt="OCAI" class="h-8 w-auto object-contain"/>
+      <span class="font-headline text-lg font-bold tracking-tight text-on-surface hidden sm:block">OCAI Architects</span>
+    </a>
+    <div class="hidden md:flex items-center gap-10">
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">Home</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="about.html">About</a>
+      <a class="font-label text-xs uppercase tracking-widest text-primary border-b border-primary pb-0.5" href="projects.html">Projects</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="services.html">Services</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" href="contact.html">Contact</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="contact.html" class="hidden md:inline-block bg-primary hover:bg-primary-container text-on-primary font-label text-xs uppercase tracking-widest px-6 py-3 transition-colors duration-300">Enquire</a>
+      <button id="menu-btn" class="md:hidden p-2 text-on-surface"><span class="material-symbols-outlined">menu</span></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-surface border-t border-outline-variant/20">
+    <div class="px-8 py-6 flex flex-col gap-5">
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="index.html">Home</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="about.html">About</a>
+      <a class="font-label text-xs uppercase tracking-widest text-primary" href="projects.html">Projects</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="services.html">Services</a>
+      <a class="font-label text-xs uppercase tracking-widest text-on-surface-variant" href="contact.html">Contact</a>
+      <a href="contact.html" class="bg-primary text-on-primary font-label text-xs uppercase tracking-widest px-6 py-3 text-center mt-2">Enquire</a>
+    </div>
+  </div>
+</nav>
+
+<main class="flex-grow pt-28 pb-24 px-8 md:px-12">
+  <!-- Header -->
+  <header class="mb-16 grid grid-cols-1 md:grid-cols-12 gap-8 items-end max-w-[1600px] mx-auto reveal">
+    <div class="md:col-span-8">
+      <p class="font-label text-[10px] uppercase tracking-[0.25em] text-primary mb-4">Portfolio</p>
+      <h1 class="font-headline text-5xl md:text-7xl font-light tracking-tight text-on-surface mb-6">Selected Works</h1>
+      <p class="font-body text-lg text-on-surface-variant max-w-2xl leading-relaxed">A curated collection of OCAI's defining projects — from hospitality landmarks to residential communities across Canada.</p>
+    </div>
+    <div class="md:col-span-4 flex md:justify-end items-end">
+      <p class="font-label text-xs uppercase tracking-widest text-on-surface-variant">2000 — Present</p>
+    </div>
+  </header>
+
+  <!-- Filters -->
+  <div class="mb-12 flex flex-wrap gap-3 border-b border-outline-variant/15 pb-8 max-w-[1600px] mx-auto reveal">
+    <button class="filter-btn active font-label text-xs uppercase tracking-widest px-5 py-2 bg-surface-container-highest text-on-surface transition-colors duration-200" data-filter="all">All</button>
+    <button class="filter-btn font-label text-xs uppercase tracking-widest px-5 py-2 bg-surface-container-highest text-on-surface transition-colors duration-200" data-filter="hotel">Hotels</button>
+    <button class="filter-btn font-label text-xs uppercase tracking-widest px-5 py-2 bg-surface-container-highest text-on-surface transition-colors duration-200" data-filter="residential">Residential</button>
+    <button class="filter-btn font-label text-xs uppercase tracking-widest px-5 py-2 bg-surface-container-highest text-on-surface transition-colors duration-200" data-filter="highrise">High-Rise</button>
+    <button class="filter-btn font-label text-xs uppercase tracking-widest px-5 py-2 bg-surface-container-highest text-on-surface transition-colors duration-200" data-filter="competition">Competitions</button>
+  </div>
+
+  <!-- Gallery Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6 max-w-[1600px] mx-auto" id="gallery">
+
+    <!-- Hyatt House - Large Feature -->
+    <div class="gallery-item block relative overflow-hidden group md:col-span-8 h-[560px] bg-surface-container-low cursor-pointer reveal" data-category="hotel">
+      <img src="images/hero_hyatt_house.png" alt="Hyatt House Southwest Winnipeg" class="absolute inset-0 w-full h-full object-cover object-center"/>
+      <div class="gallery-overlay absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-8">
+        <div class="bg-surface/90 backdrop-blur-md p-6 max-w-md transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+          <span class="font-label text-[10px] uppercase tracking-widest text-primary mb-2 block">Hotel</span>
+          <h2 class="font-headline text-2xl text-on-surface mb-1">Hyatt House Southwest Winnipeg</h2>
+          <p class="font-body text-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined" style="font-size:14px">location_on</span> Winnipeg, MB</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hyatt Centric Night - Portrait -->
+    <div class="gallery-item block relative overflow-hidden group md:col-span-4 h-[560px] bg-surface-container-low cursor-pointer reveal" data-category="hotel">
+      <img src="images/hyatt_centric_night.jpg" alt="Hyatt Centric Hotel" class="absolute inset-0 w-full h-full object-cover object-bottom"/>
+      <div class="gallery-overlay absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-6">
+        <div class="bg-surface/90 backdrop-blur-md p-5 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+          <span class="font-label text-[10px] uppercase tracking-widest text-primary mb-2 block">Hotel</span>
+          <h2 class="font-headline text-xl text-on-surface mb-1">Hyatt Centric</h2>
+          <p class="font-body text-xs text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined" style="font-size:12px">location_on</span> Winnipeg, MB</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amber Gates - Square -->
+    <div class="gallery-item block relative overflow-hidden group md:col-span-4 h-[380px] bg-surface-container-low cursor-pointer reveal" data-category="residential">
+      <img src="images/amber_gates_1.jpg" alt="Amber Gates" class="absolute inset-0 w-full h-full object-cover"/>
+      <div class="gallery-overlay absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-6">
+        <div class="bg-surface/90 backdrop-blur-md p-5 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+          <span class="font-label text-[10px] uppercase tracking-widest text-primary mb-2 block">Apartments</span>
+          <h2 class="font-headline text-xl text-on-surface mb-1">Amber Gates</h2>
+          <p class="font-body text-xs text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined" style="font-size:12px">location_on</span> Winnipeg, Canada</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Harvest Crossing - Landscape -->
+    <div class="gallery-item block relative overflow-hidden group md:col-span-8 h-[380px] bg-surface-container-low cursor-pointer reveal" data-category="residential">
+      <img src="images/harvest_crossing.jpg" alt="Harvest Crossing" class="absolute inset-0 w-full h-full object-cover object-top"/>
+      <div class="gallery-overlay absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-8">
+        <div class="bg-surface/90 backdrop-blur-md p-6 max-w-md transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+          <span class="font-label text-xs uppercase tracking-widest text-primary mb-2 block">Apartments</span>
+          <h2 class="font-headline text-2xl text-on-surface mb-1">Harvest Crossing</h2>
+          <p class="font-body text-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined" style="font-size:16px">location_on</span> Winnipeg, Canada</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mayfair Tower -->
+    <div class="gallery-item block relative overflow-hidden group md:col-span-6 h-[480px] bg-surface-container-low cursor-pointer reveal" data-category="highrise">
+      <img src="images/mayfair_1.jpg" alt="Mayfair Tower" class="absolute inset-0 w-full h-full object-cover"/>
+      <div class="gallery-overlay absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-8">
+        <div class="bg-surface/90 backdrop-blur-md p-6 max-w-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+          <span class="font-label text-xs uppercase tracking-widest text-primary mb-2 block">High-Rise</span>
+          <h2 class="font-headline text-xl text-on-surface mb-1">Mayfair Tower</h2>
+          <p class="font-body text-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined" style="font-size:16px">location_on</span> Winnipeg, Canada</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ivy Trails -->
+    <div class="gallery-item block relative overflow-hidden group md:col-span-6 h-[480px] bg-surface-container-low cursor-pointer md:mt-12 reveal" data-category="residential">
+      <img src="images/ivy_trails.jpg" alt="Ivy Trails" class="absolute inset-0 w-full h-full object-cover"/>
+      <div class="gallery-overlay absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-8">
+        <div class="bg-surface/90 backdrop-blur-md p-6 max-w-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+          <span class="font-label text-xs uppercase tracking-widest text-primary mb-2 block">Apartments</span>
+          <h2 class="font-headline text-xl text-on-surface mb-1">Ivy Trails</h2>
+          <p class="font-body text-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined" style="font-size:16px">location_on</span> Winnipeg, Canada</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Crocus Gardens -->
+    <div class="gallery-item block relative overflow-hidden group md:col-span-5 h-[400px] bg-surface-container-low cursor-pointer reveal" data-category="residential">
+      <img src="images/crocus_gardens.jpg" alt="Crocus Gardens" class="absolute inset-0 w-full h-full object-cover"/>
+      <div class="gallery-overlay absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-6">
+        <div class="bg-surface/90 backdrop-blur-md p-5 max-w-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+          <span class="font-label text-[10px] uppercase tracking-widest text-primary mb-2 block">Condominiums</span>
+          <h2 class="font-headline text-xl text-on-surface mb-1">Crocus Gardens</h2>
+          <p class="font-body text-xs text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined" style="font-size:12px">location_on</span> Winnipeg, Canada</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Murano Gardens -->
+    <div class="gallery-item block relative overflow-hidden group md:col-span-7 h-[400px] bg-surface-container-low cursor-pointer reveal" data-category="residential">
+      <img src="images/murano.jpg" alt="Murano Gardens" class="absolute inset-0 w-full h-full object-cover object-top"/>
+      <div class="gallery-overlay absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-8">
+        <div class="bg-surface/90 backdrop-blur-md p-6 max-w-md transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+          <span class="font-label text-xs uppercase tracking-widest text-primary mb-2 block">Condominiums</span>
+          <h2 class="font-headline text-2xl text-on-surface mb-1">Murano Gardens</h2>
+          <p class="font-body text-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined" style="font-size:16px">location_on</span> Winnipeg, Canada</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- L House Competition -->
+    <div class="gallery-item block relative overflow-hidden group md:col-span-12 h-[400px] bg-surface-container-low cursor-pointer reveal" data-category="competition">
+      <img src="images/l_house_1.jpg" alt="L House Competition" class="absolute inset-0 w-full h-full object-cover object-center"/>
+      <div class="gallery-overlay absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-8">
+        <div class="bg-surface/90 backdrop-blur-md p-6 max-w-md transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+          <span class="font-label text-xs uppercase tracking-widest text-primary mb-2 block">Design Competition</span>
+          <h2 class="font-headline text-2xl text-on-surface mb-1">L House — Narrow Lot Competition</h2>
+          <p class="font-body text-sm text-on-surface-variant">Award-winning entry exploring maximum spatial efficiency on a constrained urban lot.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="py-20 px-8 md:px-12 bg-surface-container-low border-t border-outline-variant/15">
+  <div class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 items-start">
+    <div class="md:col-span-2">
+      <img src="images/logo.jpg" alt="OCAI" class="h-10 w-auto object-contain mb-4"/>
+      <p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Unit B — 1214 Chevrier Blvd</p>
+      <p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Winnipeg, Manitoba R3T 1Y3</p>
+      <p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mt-4">© 2026 Otto Cheng Architect Inc.</p>
+    </div>
+    <div class="flex flex-col gap-4">
+      <a href="index.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Home</a>
+      <a href="about.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">About</a>
+      <a href="projects.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Projects</a>
+      <a href="services.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Services</a>
+      <a href="contact.html" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">Contact</a>
+    </div>
+    <div class="flex flex-col gap-4">
+      <a href="tel:+12044538898" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">204-453-8898</a>
+      <a href="mailto:studio@ocai-architects.com" class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">studio@ocai-architects.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('menu-btn').addEventListener('click',()=>{document.getElementById('mobile-menu').classList.toggle('open');});
+
+  // Filter functionality
+  const btns = document.querySelectorAll('.filter-btn');
+  const items = document.querySelectorAll('.gallery-item');
+  btns.forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      btns.forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      items.forEach(item=>{
+        if(f==='all'||item.dataset.category===f){
+          item.style.display='block';
+        } else {
+          item.style.display='none';
+        }
+      });
+    });
+  });
+
+  const observer=new IntersectionObserver((e)=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');}),{threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
